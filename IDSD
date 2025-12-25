@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Momentos</title>
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffe6e6, #fff);
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #c0392b;
+        }
+
+        p {
+            font-size: 22px;
+            color: #444;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background-color: #e74c3c;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c0392b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Momentos</h1>
+
+    <p id="mensaje">
+        No sé qué pase en el futuro,<br>
+        pero los días contigo<br>
+        siempre han sido increíbles ❤️
+    </p>
+
+    <button onclick="momentoEspecial()">Haz click 💕</button>
+
+    <br>
+
+    <img id="imagen" src="imagen1.jpg">
+
+    <audio id="musica" src="musica.mp3"></audio>
+
+    <script>
+        function momentoEspecial() {
+            document.getElementById("imagen").style.display = "block";
+            document.getElementById("imagen").src = "imagen2.jpg";
+
+            document.getElementById("mensaje").innerHTML =
+                "Gracias por cada sonrisa,<br>cada abrazo y cada momento 💖";
+
+            document.getElementById("musica").play();
+        }
+    </script>
+
+</body>
+</html>
